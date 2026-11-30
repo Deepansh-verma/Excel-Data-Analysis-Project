@@ -7,32 +7,32 @@ This project demonstrates data analysis and visualization using Microsoft Excel.
 
 ## Tools Used
 
-Microsoft Excel
-Pivot Tables
-Excel Formulas
-Data Cleaning
-Data Visualization
-Project Workflow
-Data Collection
-Data Cleaning and Preparation
-Data Analysis
-Creating Pivot Tables
-Building Interactive Dashboard
-Generating Business Insights
+- Microsoft Excel
+- Pivot Tables
+- Excel Formulas
+- Data Cleaning
+- Data Visualization
+- Project Workflow
+- Data Collection
+- Data Cleaning and Preparation
+- Data Analysis
+- Creating Pivot Tables
+- Building Interactive Dashboard
+- Generating Business Insights
 
 ## Key Features
 
-Data Cleaning and Formatting
-Data Analysis using Excel
-Pivot Table Analysis
-Interactive Dashboard
-Visual Representation of Data
+- Data Cleaning and Formatting
+- Data Analysis using Excel
+- Pivot Table Analysis
+- Interactive Dashboard
+- Visual Representation of Data
 
 ## Project Files
 
-Excel Project File (.xlsx)
-Dashboard Screenshot (.png)
-Dataset (if shareable)
+- Excel Project File (.xlsx)
+- Dashboard Screenshot (.png)
+- Dataset (if shareable)
 
 ## Key Insights
 To be updated after analyzing the project results.
