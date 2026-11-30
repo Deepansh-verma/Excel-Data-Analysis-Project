@@ -1,11 +1,11 @@
 # Excel-Data-Analysis-Project
-Data Analysis and Interactive Dashboard using Microsoft Excel
+### Data Analysis and Interactive Dashboard using Microsoft Excel
 
-Project Overview
+## Project Overview
 
 This project demonstrates data analysis and visualization using Microsoft Excel. The objective is to analyze the dataset, identify meaningful insights, and present the findings through an organized and interactive Excel dashboard.
 
-Tools Used
+## Tools Used
 
 Microsoft Excel
 Pivot Tables
@@ -20,7 +20,7 @@ Creating Pivot Tables
 Building Interactive Dashboard
 Generating Business Insights
 
-Key Features
+## Key Features
 
 Data Cleaning and Formatting
 Data Analysis using Excel
@@ -28,16 +28,16 @@ Pivot Table Analysis
 Interactive Dashboard
 Visual Representation of Data
 
-Project Files
+## Project Files
 
 Excel Project File (.xlsx)
 Dashboard Screenshot (.png)
 Dataset (if shareable)
 
-Key Insights
+## Key Insights
 To be updated after analyzing the project results.
 
-Author
+## Author
 Deepansh Verma
 
 Tools: Microsoft Excel | Data Analysis | Data Visualization
